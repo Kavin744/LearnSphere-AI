@@ -1,18 +1,10 @@
 import BrandLogo from "@/components/BrandLogo";
+import { APP_NAME } from "@/lib/branding";
 
-const Footer = () => {
-  return (
-    <footer className="py-12 border-t border-border">
-      <div className="container">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <BrandLogo size="sm" className="opacity-95" />
-          <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} SwapGyaan AI. Learn, Teach, Validate, and Grow Together.
-          </p>
-        </div>
-      </div>
-    </footer>
-  );
-};
+const Footer = () => (
+  <footer className="bg-[#0c1022] py-12 text-white">
+    <div className="container flex flex-col items-center justify-between gap-5 md:flex-row"><BrandLogo size="sm" className="[&>span]:text-white" /><p className="text-center text-sm text-slate-400">© {new Date().getFullYear()} {APP_NAME}. Built for people who never stop learning.</p><div className="rounded-full border border-white/10 px-3 py-1 text-xs font-medium text-slate-400">Learn · Share · Grow</div></div>
+  </footer>
+);
 
 export default Footer;

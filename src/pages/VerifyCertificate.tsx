@@ -5,6 +5,7 @@ import { CheckCircle, XCircle, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SUPABASE_ANON_KEY, SUPABASE_PROJECT_URL } from "@/integrations/supabase/client";
+import { APP_NAME } from "@/lib/branding";
 
 const VerifyCertificate = () => {
   const { id } = useParams();
@@ -103,7 +104,7 @@ const VerifyCertificate = () => {
               <CheckCircle className="w-8 h-8 text-secondary" />
             </div>
             <h1 className="text-2xl font-bold font-display mb-2">Certificate Verified ✅</h1>
-            <p className="text-muted-foreground mb-6">This certificate is authentic and issued by SwapGyaan AI.</p>
+            <p className="text-muted-foreground mb-6">This certificate is authentic and issued by {APP_NAME}.</p>
             <div className="bg-muted/50 rounded-xl p-4 text-left space-y-2 mb-6">
               <div className="flex justify-between text-sm">
                 <span className="text-muted-foreground">Certificate ID</span>
@@ -143,7 +144,7 @@ const VerifyCertificate = () => {
         )}
         <Link to="/">
           <Button variant="outline" className="gap-2">
-            <ArrowLeft className="w-4 h-4" /> Back to SwapGyaan AI
+            <ArrowLeft className="w-4 h-4" /> Back to {APP_NAME}
           </Button>
         </Link>
       </motion.div>

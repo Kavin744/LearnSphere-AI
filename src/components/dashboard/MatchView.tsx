@@ -128,7 +128,7 @@ const MatchView = () => {
     if (slotError) { toast.error(slotError.message); setBookingSlot(null); return; }
 
     const sessionId = crypto.randomUUID();
-    const meetingLink = `https://meet.jit.si/swapgyaan-${sessionId}`;
+    const meetingLink = `https://meet.jit.si/learnsphere-${sessionId}`;
     const { error: sessionError } = await supabase.from("sessions").insert({
       id: sessionId,
       teacher_id: slot.teacher_id,

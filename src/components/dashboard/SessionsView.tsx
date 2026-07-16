@@ -66,7 +66,7 @@ const SessionsView = () => {
 
     setSessions(data.map((s) => {
       const slot = s.slot_id ? slotMap[s.slot_id] : null;
-      const meetingLink = s.meeting_link || `https://meet.jit.si/swapgyaan-${s.id}`;
+      const meetingLink = s.meeting_link || `https://meet.jit.si/learnsphere-${s.id}`;
       return {
         ...s,
         teacher_name: nameMap[s.teacher_id] || "Unknown",
